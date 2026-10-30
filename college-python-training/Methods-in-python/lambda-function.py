@@ -11,5 +11,3 @@
 # num = int(input("Enter Your number: "))
 # i = lambda n: "Even" if n % 2 == 0 else "Odd"
 # print(i(num))
-class Rec:
-    
